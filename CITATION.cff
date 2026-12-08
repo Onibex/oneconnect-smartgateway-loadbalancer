@@ -14,7 +14,7 @@ license-url: "https://polyformproject.org/licenses/strict/1.0.0"
 version: "2.1.0"
 date-released: "2026-11-06"
 url: "https://onibex.com"
-repository-code: "https://github.com/onibex/oneconnect-loadbalancer"
+repository-code: "https://github.com/Onibex/oneconnect-smartgateway-loadbalancer"
 keywords:
   - service-discovery
   - eureka
