@@ -2,7 +2,7 @@
 
 Netflix Eureka service registry and Spring Cloud Gateway (service-discovery / load-balanced topology). Part of the **Onibex OneConnect** platform.
 
-> **Two gateway topologies.** This repository is the **service-discovery** gateway: a Spring Cloud Gateway that resolves routes dynamically through the bundled Netflix **Eureka** registry (load-balanced topology). For the standalone gateway with edge authentication and static routes, see [`oneconnect-api-gateway`](https://github.com/onibex/oneconnect-api-gateway).
+> **Two gateway topologies.** This repository is the **service-discovery** gateway: a Spring Cloud Gateway that resolves routes dynamically through the bundled Netflix **Eureka** registry (load-balanced topology). For the standalone gateway with edge authentication and static routes, see [`oneconnect-smartgateway-api-gateway`](https://github.com/Onibex/oneconnect-smartgateway-api-gateway).
 
 ## Role
 
